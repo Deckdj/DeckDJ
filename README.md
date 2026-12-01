@@ -121,6 +121,81 @@ uninstaller. Delete them by hand if you do not need them.
 
 The Steam and ··· buttons stay with Steam (volume, brightness).
 
+## User guide
+
+### Before you play
+
+- Start DeckDJ from the desktop application menu, not from Steam: under
+  Steam the controller gets Steam's own layout and the triggers do not work.
+- The triggers also click the mouse on the desktop. Keep the pointer on
+  **⊕ CURSOR PARK**: clicks there do nothing.
+- While DeckDJ is open, the screen stays on and the Deck does not sleep.
+  Plug in the charger for long sets; the status bar shows the battery.
+- If the pointer grows when you move it fast, turn off Shake Cursor:
+  System Settings → Accessibility → Shake Cursor (on some versions:
+  Desktop Effects → Shake Cursor).
+
+### Sound
+
+Click the mode tag in the status bar to open **Audio Setup** and choose a
+mode:
+
+| Mode | Hall (MASTER) | Headphones (PHONES) |
+|---|---|---|
+| MASTER ONLY | one output | — |
+| SPLIT CUE (MONO) | one output, left channel | the same output, right channel (split cable) |
+| SPEAKER + PHONES | Deck speakers | headphones (3.5 mm jack or another output) |
+| MASTER BT · PHONES 3.5 | Bluetooth | 3.5 mm jack |
+| MASTER 3.5 · PHONES BT | 3.5 mm jack | Bluetooth |
+| MASTER + PHONES | one output | another output, e.g. a USB audio interface |
+
+If the headphones output fails, the hall keeps playing (yellow FAILSAFE
+tag).
+
+### Browser
+
+| Control | Action |
+|---|---|
+| Folder… / Refresh | choose the music folder / read it again |
+| Left stick | select a track |
+| L1 / R1 | load it to deck A / B |
+| Y, D-pad | change the sort order |
+| A | preview in the headphones (two-output modes) |
+| X | only tracks within ±8% of the tempo on air |
+
+Sort orders: file name, BPM ↑ / ↓, BPM ∩ (build, peak, cool down), key
+(circle of fifths), By On Air (matching keys first), artist, My Order
+(drag rows with the mouse; kept for each folder). A track played on the
+master for a minute turns gray.
+
+### Beat grid and cue points
+
+BPM and the beat grid come from the analysis. If they are wrong, fix them
+on the deck card with the mouse:
+
+| Button | Action |
+|---|---|
+| ÷2 / ×2 | half / double BPM |
+| TAP | tap the tempo |
+| DOWNBEAT | the nearest beat becomes beat 1 of the bar |
+| ◀ ▶ | move the grid 5 ms earlier / later |
+| ↺ | back to the analysis |
+
+Edits are saved with the track and stay after renaming or moving the file.
+The automatic cue point is set in Settings → Mixing → Auto cue: first sound,
+first downbeat or first kick. Your own cue point: L5 / R5 + trigger.
+
+### Recording
+
+L4 + L5 + R4 + R5 + View (⧉) + ≡ starts and stops the recording (also the
+REC button in Audio Setup). The hall mix is saved as WAV with a track list
+in `~/Music/DeckDJ Recordings`.
+
+### Settings
+
+Status bar → Settings: tempo range, auto cue, BPM range, QUANTIZE, BAR SYNC,
+auto gain (Mixing); STOP hold time, pitch bend range, rumble (Controller).
+
 ## Report a bug
 
 Open [Issues](https://github.com/Deckdj/DeckDJ/issues) → **New issue** →
