@@ -1,0 +1,93 @@
+DeckDJ LICENSE AGREEMENT
+
+Copyright © 2026 Deckdj. All rights reserved.
+
+
+1. General provisions
+
+DeckDJ is free, closed-source software. The source code of the program is
+not published.
+
+This license sets out the terms of use and distribution of DeckDJ.
+
+
+2. Permitted use
+
+You may:
+
+1. Download, install and use DeckDJ free of charge for its intended
+   purpose.
+2. Distribute unmodified copies of DeckDJ free of charge.
+
+Using the program to earn income, including paid DJ performances, does not
+require paying any license fees to the author of the program.
+
+
+3. Restrictions on use and distribution
+
+You may not:
+
+1. Sell DeckDJ or charge any fee for it, either on its own or as part of
+   another product.
+2. Modify DeckDJ or distribute modified copies of it.
+3. Reverse engineer, decompile or disassemble DeckDJ, except where
+   permitted by the licenses of the third-party libraries included in the
+   program (see section 5) or by applicable law.
+4. Remove or change the text of this license, the copyright notice or the
+   third-party notices.
+
+
+4. Purpose of the program and conditions of use
+
+DeckDJ is a free program for DJs.
+
+The program is not positioned as professional software that guarantees
+uninterrupted operation during DJ performances.
+
+Although DeckDJ may be used for professional activities and at paid events,
+the author does not guarantee uninterrupted operation of the program, its
+compatibility with all systems and equipment, or its fitness for any
+particular professional task.
+
+The user is solely responsible for assessing whether the program suits
+their purposes, for checking that it works, and for taking the necessary
+precautions before using it at public and commercial events.
+
+
+5. Third-party libraries and components
+
+DeckDJ includes libraries and components developed by other authors,
+including BASS and its add-ons, SDL2, GTK2 and others.
+
+These components are distributed under their own licenses. Their list and
+the corresponding notices are given in the file THIRD_PARTY.txt.
+
+Nothing in this license limits the rights granted to users by the licenses
+of the third-party components.
+
+In particular, users may replace the libraries distributed under the LGPL
+license with modified versions of them and debug the changes made, in
+accordance with the terms of the respective licenses.
+
+
+6. No warranty and limitation of liability
+
+DeckDJ is provided "as is", without any warranties, express or implied.
+
+The author does not guarantee that the program is free of errors, that it
+works without interruption, that it is compatible with any particular
+hardware or software, or that it meets the user's expectations.
+
+The author is not liable for any damage, loss or harm arising from the use
+of the program or the inability to use it, including loss of files, data
+corruption, hardware failures or interrupted DJ performances.
+
+
+7. Official download source
+
+The official version of DeckDJ is available for free download at:
+
+https://github.com/Deckdj/DeckDJ
+
+It is recommended to download the program only from the official source,
+to avoid using unauthorized or modified copies.

@@ -1,0 +1,84 @@
+name: Bug report
+description: Something in DeckDJ does not work as expected
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting! One problem per report, please.
+  - type: input
+    id: version
+    attributes:
+      label: DeckDJ version
+      description: Shown in the window title, for example 0.9.0
+      placeholder: 0.9.0
+    validations:
+      required: true
+  - type: dropdown
+    id: model
+    attributes:
+      label: Steam Deck model
+      options:
+        - LCD
+        - OLED
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: steamos
+    attributes:
+      label: SteamOS version
+      description: Settings → System → OS Version, for example 3.8.16
+    validations:
+      required: true
+  - type: dropdown
+    id: audio
+    attributes:
+      label: Sound setup
+      options:
+        - Deck speakers only
+        - Headphones in the 3.5 mm jack
+        - Bluetooth
+        - USB audio interface
+        - Other (please describe below)
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you see or hear?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to repeat it
+      description: What did you do right before the problem?
+      placeholder: |
+        1. Loaded a FLAC track to deck A
+        2. Pressed X (SYNC)
+        3. ...
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+  - type: dropdown
+    id: often
+    attributes:
+      label: How often does it happen?
+      options:
+        - Every time
+        - Sometimes
+        - Once
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: |
+        Start DeckDJ from Konsole with
+        `~/Applications/DeckDJ.AppImage 2>&1 | tee ~/deckdj-log.txt`,
+        repeat the problem, close DeckDJ and attach ~/deckdj-log.txt here
+        (drag the file into this box). Screenshots are welcome too.
