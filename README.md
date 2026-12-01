@@ -3,8 +3,7 @@
 **DJ software for Steam Deck. Your mix is in your hands!**
 
 DeckDJ turns a Steam Deck into a two-deck DJ controller and mixer. You play
-the whole set with the buttons, sticks and triggers — no touchscreen, no
-mouse, no extra hardware.
+the whole set with the buttons, sticks and triggers.
 
 DeckDJ is free (freeware). Version 0.9 is a beta.
 
