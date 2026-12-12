@@ -16,8 +16,8 @@ DeckDJ is free (freeware). Version 0.9 is a beta.
   filter, automatic gain.
 - Loops (also backward), beat jump, four hot cues per deck, auto cue on the
   first sound, the first downbeat or the first kick.
-- Beat-synced effects (echo, reverb, flanger, phaser, roll, brake and more)
-  and a sampler.
+- Beat-synced effects (echo, reverb, flanger, phaser, roll, brake and more),
+  RADIO (tune an old radio with the stick) and a sampler.
 - VINYL mode for scratching, with SLIP.
 - Headphone cue (PHONES): split cue on one jack, Deck speaker + headphones,
   Bluetooth + headphones, or two outputs such as a USB audio interface.
@@ -56,7 +56,7 @@ To install a file you downloaded yourself from the
 [Releases](https://github.com/Deckdj/DeckDJ/releases) page:
 
 ```
-bash install.sh DeckDJ-0.9.0-x86_64.AppImage
+bash install.sh DeckDJ-0.9.1-x86_64.AppImage
 ```
 
 ## Update
