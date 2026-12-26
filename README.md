@@ -56,7 +56,7 @@ To install a file you downloaded yourself from the
 [Releases](https://github.com/Deckdj/DeckDJ/releases) page:
 
 ```
-bash install.sh DeckDJ-0.9.1-x86_64.AppImage
+bash install.sh DeckDJ-*-x86_64.AppImage
 ```
 
 ## Update

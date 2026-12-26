@@ -8,7 +8,7 @@
 # Remove everything (asks to type "yes"):
 #   curl -fsSL https://raw.githubusercontent.com/Deckdj/DeckDJ/main/install.sh | bash -s -- --purge
 # Install an AppImage you downloaded yourself:
-#   bash install.sh DeckDJ-x.y.z-x86_64.AppImage
+#   bash install.sh DeckDJ-*-x86_64.AppImage      (several files — the newest)
 #
 # Files: ~/Applications/DeckDJ.AppImage, the icon and the menu entry
 # (Multimedia) in ~/.local/share. Settings: ~/.config/DeckDJ. Analysis cache:
@@ -165,6 +165,13 @@ DESKTOP_EOF
   echo "Update later: run the same command again."
 }
 
+# Several files given (DeckDJ-*-x86_64.AppImage matched more than one
+# download) — the newest version
+newest_arg() {
+  [ "$#" -gt 0 ] || return 0
+  printf '%s\n' "$@" | sort -V | tail -1
+}
+
 main() {
   if [ "$(id -u)" = "0" ]; then
     fail "do not run with sudo: DeckDJ installs for your user only"
@@ -176,7 +183,7 @@ main() {
     --remove) remove ;;
     --purge) purge ;;
     -*) fail "unknown option: $1 (use --remove or --purge)" ;;
-    *) install_app "${1:-}" ;;
+    *) install_app "$(newest_arg "$@")" ;;
   esac
 }
 
